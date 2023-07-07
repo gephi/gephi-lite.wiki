@@ -9,6 +9,8 @@ When you dev you have to add your keys in it, and that's all.
 If you forgot to add your keys, you can run `npm run translations-scan`.
 This will add all the missing keys in the `dev.json`
 
+NOTE: In dev mode, the "Dev langage" is available in the lang selector.
+
 ## Weblate integration
 
 We use weblate to manage the tanslation of Gephi-lite : https://hosted.weblate.org/projects/gephi/gephi-lite
@@ -19,7 +21,15 @@ This will create a commit on the `weblate-i18n` branch of `gephi-lite` and creat
 
 Weblate only modify local files (ie. not the `dev.json`), so we should not have conflict on this branch.
 
-## How to add a new locale
+## Lifecycle 
+
+```
+(Dev) -[UPDATE]-> (`src/locale/dev.json`) <-[READ]- (Weblate) -[WRITE]-> (`src/locale/{locale}.json`) 
+```
+
+## FAQ
+
+### How to add a new locale
 
 On weblate, a user can create a new locale and work on the translation, and then a new locale file in the project will be available.
 
