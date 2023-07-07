@@ -1,5 +1,3 @@
-# Working with I18N
-
 We use `react-i18n` to handle text translation is the application.
 Locale files are under the directory `src/locales`.
 
