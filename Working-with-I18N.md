@@ -21,6 +21,15 @@ This will create a commit on the `weblate-i18n` branch of `gephi-lite` and creat
 
 Weblate only modify local files (ie. not the `dev.json`), so we should not have conflict on this branch.
 
+### Adding weblate git repo 
+
+```
+$> git remote add weblate https://hosted.weblate.org/git/gephi/gephi-lite/ 
+$> git remote update weblate
+$> git checkout weblate/dev
+$> git checkout weblate/main
+```
+
 ## Lifecycle 
 
 ```
