@@ -59,3 +59,16 @@ To enable this new locale in the application you have to define it in the file h
 
 That's all folks. 
 
+### How to solve `same translation` issue for en language
+
+The `en` language is very often just a copy of the dev language which is prefilled with english language.
+
+Thus Weblate throws lot of warning for `same translations`.
+
+To remove those warning in bulk: 
+
+- go to bulk action page in the english language https://hosted.weblate.org/projects/gephi/gephi-lite/en/#bulk-edit
+- filter on: check:same
+- apply tag : ignore-same
+
+
