@@ -28,14 +28,19 @@ Weblate is using git with the code source of the project :
 ```
 $> git remote add weblate https://hosted.weblate.org/git/gephi/gephi-lite/ 
 $> git remote update weblate
-$> git switch -c weblate-dev weblate/
+$> git switch -c weblate-dev weblate/dev
 ```
 
-## Lifecycle 
+### Lifecycle 
 
 ```
 (Dev) -[UPDATE]-> (`src/locale/dev.json`) <-[READ]- (Weblate) -[WRITE]-> (`src/locale/{locale}.json`) 
 ```
+
+* Weblate rebase its `dev` branch with the `dev` one of the project.
+* We you do modification on the interface, weblate commit to its `dev` branch
+* Every day, if there is an update, weblate push into `weblate-i18n` on github, and do a PR
+
 
 ## FAQ
 
