@@ -50,3 +50,12 @@ On weblate, a user can create a new locale and work on the translation, and then
 
 To enable this new locale in the application you have to define it in the file https://github.com/gephi/gephi-lite/blob/dev/src/locales/locales.ts
 
+### How to solve conflict 
+
+* Add locally the dev branch of weblate (see the `Git weblate` section)
+* Update the branch :  `(weblate-dev $)> git pull` 
+* Go on the dev branch : `(weblate-dev $)> git checkout dev`
+* Rebase the `weblate-dev`  branch into the `dev` one : `git rebase weblate-dev`
+
+That's all folks. 
+
